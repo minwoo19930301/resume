@@ -1,8 +1,8 @@
 {
-  "release": "f7b95dd592133a5c",
+  "release": "f71087dd9c522828",
   "files": {
     "index.html": {
-      "sha256": "923fc71133dc5e5e3d9b6c707858fb419c1b2d3fcc61929980eebf8b2640bd03",
+      "sha256": "b5a2867bc819a9e6671100ea0eb8e3eaabaf72d8d506610cbe147147a6a6d2ae",
       "bytes": 74634
     },
     "styles.css": {
@@ -10,8 +10,8 @@
       "bytes": 35620
     },
     "assets/content.js": {
-      "sha256": "f9af5b9e96ca120a68017690623981ada2cd53fbbdafad2df891acdfc8128ff2",
-      "bytes": 233901
+      "sha256": "7e4f2c7c40115503bc8621a1ce2faecc76593f6bc50292bad5293f43612ff4ef",
+      "bytes": 233886
     },
     "assets/locale.js": {
       "sha256": "187d85c30fff9588e9b60e91de51da47d1a798f62a49b888c637942946700972",
