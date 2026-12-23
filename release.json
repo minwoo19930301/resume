@@ -1,17 +1,17 @@
 {
-  "release": "26fcf0b931550609",
+  "release": "8a8760ca07dfdb86",
   "files": {
     "index.html": {
-      "sha256": "2af55bb83d36240e84a3b81cd774e6dcc73910b06c14b0e1e32371b1b625cfad",
-      "bytes": 74770
+      "sha256": "17338e8d38f0144b68661fa7e2b60f402bb074c2e95079fede9959dec83da94a",
+      "bytes": 74789
     },
     "styles.css": {
       "sha256": "21462f76640ccdea74a7108c3351d3cda0a03cbc4c3dbd6240c4f75aaf66c13b",
       "bytes": 35620
     },
     "assets/content.js": {
-      "sha256": "b2e9c1fbb58391b9d785612c96b58b6f0a82e044aba2a90d98e8fe92ce5a1a5c",
-      "bytes": 234527
+      "sha256": "51a558f8b8fd191ac6ef24e28aa9ab17d3ef08824031e12eed639c96e787cc5f",
+      "bytes": 234755
     },
     "assets/locale.js": {
       "sha256": "187d85c30fff9588e9b60e91de51da47d1a798f62a49b888c637942946700972",
